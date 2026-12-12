@@ -4,9 +4,9 @@ A free recording app for Mac. It records you and a guest, plays a video or share
 
 **[Download Podcast Studio](https://github.com/MgtyQUINN/podcast-studio/releases/latest)**
 
-[![Watch the video](images/4-intro.jpg)](podcast-studio.mp4)
+**Watch how it works** (1.5 minutes):
 
-▶ [Watch how it works](podcast-studio.mp4) (1 minute)
+https://github.com/user-attachments/assets/c6911093-b653-4418-a03d-d1bcefcb5f0d
 
 ## What it does
 
