@@ -1,6 +1,6 @@
 # Podcast Studio
 
-A free recording app for Mac. It records you, plays a video or shares your screen, and saves a finished video.
+A free recording app for Mac. It records you and a guest, plays a video or shares your screen, and saves a finished video.
 
 **[Download Podcast Studio](https://github.com/MgtyQUINN/podcast-studio/releases/latest)**
 
@@ -14,6 +14,8 @@ A free recording app for Mac. It records you, plays a video or shares your scree
 - Plays a video from YouTube while you record, with you in a circle in the corner
 - Shares your screen or a single window
 - "Back to me" returns to full picture
+- **New in 0.8:** invite a guest with a link. The guest joins from a computer or phone, with nothing to install, and appears side by side with you
+- **New in 0.8:** the guest is muted automatically while a video plays, and "Mute guest" mutes at any other time
 - Saves two files per take in Movies → Studio: `camera.mp4` (just you) and `program.mp4` (the finished video, with microphone and Mac sound on separate tracks)
 
 ![The app window](images/1-window.jpg)
@@ -38,7 +40,9 @@ Only approve apps from people you trust.
 
 ## Good to know
 
-- Use headphones, so sound from the Mac does not leak into the microphone.
+- Use headphones, so sound from the Mac does not leak into the microphone. With a guest they are a must.
+- Press "Invite guest" before you start recording. While the guest is muted, you do not hear them either.
+- The video link between you and the guest runs through the free service [VDO.Ninja](https://vdo.ninja).
 - Only publish music and videos you have the right to use.
 - The video above is a demonstration: stock footage from Pexels, an AI narrator and a fictional website. The song is my own.
 
