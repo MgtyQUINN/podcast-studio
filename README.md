@@ -11,6 +11,7 @@ https://github.com/user-attachments/assets/c6911093-b653-4418-a03d-d1bcefcb5f0d
 ## What it does
 
 - Records you with your camera and microphone
+- **New in 0.9.1:** a larger window, up to 1920 pixels wide, with a bigger camera picture and bigger buttons
 - **New in 0.9:** plays a video from YouTube, Vimeo, most other video sites or your own Mac while you record, with you in a circle in the corner
 - Shares your screen or a single window
 - "Back to me" returns to full picture
