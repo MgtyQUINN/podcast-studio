@@ -11,11 +11,11 @@ https://github.com/user-attachments/assets/c6911093-b653-4418-a03d-d1bcefcb5f0d
 ## What it does
 
 - Records you with your camera and microphone
-- Plays a video from YouTube while you record, with you in a circle in the corner
+- **New in 0.9:** plays a video from YouTube, Vimeo, most other video sites or your own Mac while you record, with you in a circle in the corner
 - Shares your screen or a single window
 - "Back to me" returns to full picture
-- **New in 0.8:** invite a guest with a link. The guest joins from a computer or phone, with nothing to install, and appears side by side with you
-- **New in 0.8:** the guest is muted automatically while a video plays, and "Mute guest" mutes at any other time
+- Invite a guest with a link. The guest joins from a computer or phone, with nothing to install, and appears side by side with you
+- The guest is muted automatically while a video plays, and "Mute guest" mutes at any other time
 - Saves two files per take in Movies → Studio: `camera.mp4` (just you) and `program.mp4` (the finished video, with microphone and Mac sound on separate tracks)
 
 ![The app window](images/1-window.jpg)
